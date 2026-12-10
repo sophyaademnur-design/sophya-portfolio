@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Calculator | Sophya's Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="page-wrapper">
+    <!-- Back to Portfolio Button -->
+    <a href="../../index.html" class="back-btn">&#8592; Back to Portfolio</a>
+
+    <section class="app-card">
+      <h1>Cute Calculator &#129518;</h1>
+
+      <!-- Display Screen -->
+      <div class="display-box" aria-live="polite">
+        <div id="expression" class="expression-text"></div>
+        <div id="display" class="display-screen">0</div>
+      </div>
+
+      <!-- Calculator Keypad -->
+      <div class="keypad">
+        <button type="button" class="btn btn-clear" data-action="clear">C</button>
+        <button type="button" class="btn btn-util" data-action="backspace" aria-label="Backspace">&#9003;</button>
+        <button type="button" class="btn btn-op" data-operator="/" aria-label="Divide">&divide;</button>
+        <button type="button" class="btn btn-op" data-operator="*" aria-label="Multiply">&times;</button>
+
+        <button type="button" class="btn btn-num" data-number="7">7</button>
+        <button type="button" class="btn btn-num" data-number="8">8</button>
+        <button type="button" class="btn btn-num" data-number="9">9</button>
+        <button type="button" class="btn btn-op" data-operator="-" aria-label="Subtract">&minus;</button>
+
+        <button type="button" class="btn btn-num" data-number="4">4</button>
+        <button type="button" class="btn btn-num" data-number="5">5</button>
+        <button type="button" class="btn btn-num" data-number="6">6</button>
+        <button type="button" class="btn btn-op" data-operator="+" aria-label="Add">+</button>
+
+        <button type="button" class="btn btn-num" data-number="1">1</button>
+        <button type="button" class="btn btn-num" data-number="2">2</button>
+        <button type="button" class="btn btn-num" data-number="3">3</button>
+        <button type="button" class="btn btn-equals" data-action="equals" aria-label="Equals">=</button>
+
+        <button type="button" class="btn btn-num btn-zero" data-number="0">0</button>
+        <button type="button" class="btn btn-num" data-number=".">.</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

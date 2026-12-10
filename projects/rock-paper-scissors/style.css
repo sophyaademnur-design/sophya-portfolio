@@ -1,0 +1,204 @@
+/* ==========================================================================
+   PROJECT 1: ROCK PAPER SCISSORS - PASTEL GIRLY THEME
+   ========================================================================== */
+
+:root {
+  --pink: #ffd6e8;
+  --pink-light: #fff0f6;
+  --lavender: #e8ddff;
+  --peach: #ffe3d3;
+  --baby-blue: #d9f1ff;
+  --accent: #c92a76;
+  --accent-hover: #a61e61;
+  --text-dark: #3b2c44;
+  --text-muted: #635170;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  color: var(--text-dark);
+  background: linear-gradient(135deg, var(--pink-light), #f5efff, #eef9ff);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px 16px;
+}
+
+.page-wrapper {
+  width: 100%;
+  max-width: 520px;
+}
+
+.back-btn {
+  display: inline-block;
+  margin-bottom: 16px;
+  padding: 8px 18px;
+  background: #ffffff;
+  color: var(--accent);
+  border: 2px solid var(--pink);
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.back-btn:hover {
+  background-color: var(--pink);
+  transform: translateX(-3px);
+}
+
+.app-card {
+  background: #ffffff;
+  border: 2px solid var(--pink);
+  border-radius: 24px;
+  padding: 32px 24px;
+  text-align: center;
+  box-shadow: 0 12px 30px rgba(133, 86, 138, 0.14);
+}
+
+h1 {
+  font-family: "Pacifico", cursive;
+  color: var(--accent);
+  font-size: 2rem;
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  margin-bottom: 24px;
+}
+
+/* Scoreboard */
+.scoreboard {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.score-box {
+  padding: 12px 8px;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+.player-box { background-color: var(--pink); }
+.draw-box { background-color: var(--lavender); }
+.computer-box { background-color: var(--baby-blue); }
+
+.score-label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.score-value {
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+/* Emoji Choice Buttons */
+.choices {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.choice-btn {
+  background: linear-gradient(180deg, #ffffff 0%, var(--pink-light) 100%);
+  border: 2px solid var(--lavender);
+  border-radius: 20px;
+  padding: 16px 8px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  font-family: inherit;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.choice-btn:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent);
+  box-shadow: 0 8px 18px rgba(201, 42, 118, 0.16);
+}
+
+.choice-btn .emoji {
+  font-size: 2.3rem;
+}
+
+.choice-btn .label {
+  font-weight: 600;
+  color: var(--text-dark);
+  font-size: 0.92rem;
+}
+
+/* Result Area */
+.result-area {
+  background-color: var(--peach);
+  border-radius: 16px;
+  padding: 16px;
+  margin-bottom: 20px;
+  min-height: 82px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.moves-text {
+  font-size: 0.92rem;
+  color: var(--text-muted);
+}
+
+.result-text {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--accent);
+  margin-top: 4px;
+}
+
+/* Reset Button */
+.reset-btn {
+  background-color: var(--accent);
+  color: #ffffff;
+  border: none;
+  border-radius: 999px;
+  padding: 11px 28px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.reset-btn:hover {
+  background-color: var(--accent-hover);
+  transform: scale(1.03);
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--text-dark);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+  }
+}

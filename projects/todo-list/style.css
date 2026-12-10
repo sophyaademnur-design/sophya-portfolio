@@ -1,0 +1,280 @@
+/* ==========================================================================
+   PROJECT 2: SCHEDULE / TO-DO LIST MANAGER - PASTEL GIRLY THEME
+   ========================================================================== */
+
+:root {
+  --pink: #ffd6e8;
+  --pink-light: #fff0f6;
+  --lavender: #e8ddff;
+  --peach: #ffe3d3;
+  --baby-blue: #d9f1ff;
+  --accent: #c92a76;
+  --accent-hover: #a61e61;
+  --text-dark: #3b2c44;
+  --text-muted: #635170;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  color: var(--text-dark);
+  background: linear-gradient(135deg, var(--pink-light), #f5efff, #eef9ff);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px 16px;
+}
+
+/* Visually hidden helper class for accessible labels */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+}
+
+.page-wrapper {
+  width: 100%;
+  max-width: 540px;
+}
+
+.back-btn {
+  display: inline-block;
+  margin-bottom: 16px;
+  padding: 8px 18px;
+  background: #ffffff;
+  color: var(--accent);
+  border: 2px solid var(--pink);
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.back-btn:hover {
+  background-color: var(--pink);
+  transform: translateX(-3px);
+}
+
+.app-card {
+  background: #ffffff;
+  border: 2px solid var(--lavender);
+  border-radius: 24px;
+  padding: 30px 24px;
+  box-shadow: 0 12px 30px rgba(133, 86, 138, 0.14);
+}
+
+h1 {
+  font-family: "Pacifico", cursive;
+  color: var(--accent);
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.92rem;
+  margin-bottom: 22px;
+}
+
+/* Form Styles */
+.task-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+#task-input,
+#time-input {
+  width: 100%;
+  padding: 11px 14px;
+  border: 2px solid var(--pink);
+  border-radius: 14px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  color: var(--text-dark);
+  background: #fffafc;
+}
+
+#task-input:focus,
+#time-input:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.form-row {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.time-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+}
+
+.time-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+#time-input {
+  width: auto;
+  flex: 1;
+  min-width: 120px;
+}
+
+.add-btn {
+  background-color: var(--accent);
+  color: #ffffff;
+  border: none;
+  border-radius: 999px;
+  padding: 11px 22px;
+  font-family: inherit;
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.add-btn:hover {
+  background-color: var(--accent-hover);
+  transform: scale(1.03);
+}
+
+/* Remaining Tasks Bar */
+.status-bar {
+  background-color: var(--baby-blue);
+  border-radius: 12px;
+  padding: 8px 14px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--text-dark);
+  margin-bottom: 14px;
+  text-align: center;
+}
+
+/* Task List */
+.task-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: 16px;
+  background-color: var(--pink-light);
+  border: 1.5px solid var(--pink);
+  transition: background-color 0.2s ease;
+}
+
+.task-item.done {
+  background-color: #f4f1f8;
+  border-color: var(--lavender);
+}
+
+.task-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  cursor: pointer;
+}
+
+.task-checkbox {
+  width: 19px;
+  height: 19px;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
+.task-details {
+  display: flex;
+  flex-direction: column;
+}
+
+.task-text {
+  font-size: 0.95rem;
+  font-weight: 500;
+  word-break: break-word;
+}
+
+/* Strike-through when task is marked done */
+.task-item.done .task-text {
+  text-decoration: line-through;
+  color: var(--text-muted);
+}
+
+.task-time {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--accent);
+  background-color: var(--peach);
+  padding: 2px 9px;
+  border-radius: 999px;
+  width: fit-content;
+  margin-top: 3px;
+}
+
+.delete-btn {
+  background-color: #ffffff;
+  color: var(--accent);
+  border: 1.5px solid var(--pink);
+  border-radius: 10px;
+  padding: 5px 10px;
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.delete-btn:hover {
+  background-color: var(--accent);
+  color: #ffffff;
+}
+
+.empty-message {
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin-top: 12px;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid var(--text-dark);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+  }
+}

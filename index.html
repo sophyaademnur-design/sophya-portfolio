@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sophya Ademnur Berhe | Student Portfolio</title>
+
+  <!-- Friendly Google Fonts: Pacifico for cute headings, Quicksand & Poppins for clean readable text -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;500;600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Link to our external stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ================= HEADER & NAVIGATION ================= -->
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <!-- Brand / Logo -->
+      <a href="#about" class="logo">
+        <span aria-hidden="true">&#10024;</span> Sophya
+      </a>
+
+      <!-- Mobile Hamburger Button (shown on small screens) -->
+      <button
+        class="menu-toggle"
+        id="menu-toggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-links"
+      >
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <!-- Navigation Links -->
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" class="nav-link">About Me</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ================= MAIN CONTENT ================= -->
+  <main class="container">
+
+    <!-- SECTION 1: ABOUT ME -->
+    <section id="about" class="section about-section reveal">
+      <div class="about-card">
+        <!-- Photo Placeholder (replace the SVG/image inside when you have your own photo!) -->
+        <div class="photo-wrapper">
+          <!--
+            TIP: To use your own photo later:
+            1. Save your picture (for example "sophya.jpg") inside this folder.
+            2. Replace the <svg>...</svg> below with:
+               <img src="sophya.jpg" alt="Portrait photo of Sophya Ademnur Berhe" class="profile-photo">
+          -->
+          <div class="photo-placeholder" role="img" aria-label="Illustrated student portrait placeholder for Sophya Ademnur Berhe">
+            <span class="photo-emoji" aria-hidden="true">&#127800;</span>
+            <span class="photo-label">Photo Coming Soon</span>
+            <span class="photo-sub">Sophya A. B.</span>
+          </div>
+        </div>
+
+        <!-- Bio & Details -->
+        <div class="about-content">
+          <p class="greeting-pill">&#128150; Hello &amp; Welcome!</p>
+          <h1 class="student-name">Sophya Ademnur Berhe</h1>
+          <p class="school-info">
+            <strong>Grade 10</strong> &bull; Merciful Paradise Academy, Ethiopia
+          </p>
+          <p class="email-info">
+            &#9993;&#65039; <a href="mailto:sophyaademnur@gmail.com">sophyaademnur@gmail.com</a>
+          </p>
+
+          <!-- Short Bio (2-3 sentences - feel free to edit these lines!) -->
+          <p class="bio-text">
+            Hi! I am a curious 10th-grade student at Merciful Paradise Academy in Ethiopia who loves learning how websites work.
+            I enjoy turning simple everyday ideas into colorful, interactive web pages using HTML, CSS, and JavaScript.
+            Every project below is something I built step by step while practicing my coding skills!
+          </p>
+
+          <!-- Interests & Skills as Cute Tags / Badges -->
+          <div class="badges-group">
+            <h2 class="badges-heading">Interests &amp; Skills &#11088;</h2>
+            <ul class="badge-list">
+              <li class="badge badge-pink">&#128187; HTML &amp; CSS</li>
+              <li class="badge badge-lavender">&#9889; JavaScript</li>
+              <li class="badge badge-peach">&#127912; Creative Web Design</li>
+              <li class="badge badge-blue">&#129513; Problem Solving</li>
+              <li class="badge badge-pink">&#128218; Reading &amp; Learning</li>
+              <li class="badge badge-lavender">&#10024; UI Aesthetics</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: PROJECTS -->
+    <section id="projects" class="section projects-section reveal">
+      <div class="section-header">
+        <h2 class="section-title">My Mini Projects &#127775;</h2>
+        <p class="section-subtitle">
+          Five interactive apps built with beginner-friendly HTML, CSS, and JavaScript.
+        </p>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- Project 1: Rock Paper Scissors -->
+        <article class="project-card reveal">
+          <div class="card-icon" aria-hidden="true">&#9994;&#9995;&#9996;&#65039;</div>
+          <h3 class="project-title">Rock Paper Scissors</h3>
+          <p class="project-desc">
+            Play against the computer with cute emoji buttons, live score tracking, and instant win/lose/draw results.
+          </p>
+          <div class="tools-used">
+            <span class="tool-tag">HTML</span>
+            <span class="tool-tag">CSS</span>
+            <span class="tool-tag">JavaScript</span>
+          </div>
+          <a href="projects/rock-paper-scissors/index.html" class="play-btn">
+            Play / Try it &#10024;
+          </a>
+        </article>
+
+        <!-- Project 2: Schedule / To-Do List Manager -->
+        <article class="project-card reveal">
+          <div class="card-icon" aria-hidden="true">&#128221;</div>
+          <h3 class="project-title">Schedule &amp; To-Do Manager</h3>
+          <p class="project-desc">
+            Plan your study day by adding timed tasks, checking them off, and seeing how many tasks remain.
+          </p>
+          <div class="tools-used">
+            <span class="tool-tag">HTML</span>
+            <span class="tool-tag">CSS</span>
+            <span class="tool-tag">JavaScript</span>
+          </div>
+          <a href="projects/todo-list/index.html" class="play-btn">
+            Play / Try it &#10024;
+          </a>
+        </article>
+
+        <!-- Project 3: Simple Calculator -->
+        <article class="project-card reveal">
+          <div class="card-icon" aria-hidden="true">&#129518;</div>
+          <h3 class="project-title">Simple Calculator</h3>
+          <p class="project-desc">
+            A clean pastel calculator for quick addition, subtraction, multiplication, and division.
+          </p>
+          <div class="tools-used">
+            <span class="tool-tag">HTML</span>
+            <span class="tool-tag">CSS</span>
+            <span class="tool-tag">JavaScript</span>
+          </div>
+          <a href="projects/calculator/index.html" class="play-btn">
+            Play / Try it &#10024;
+          </a>
+        </article>
+
+        <!-- Project 4: Random Quote Generator -->
+        <article class="project-card reveal">
+          <div class="card-icon" aria-hidden="true">&#128172;</div>
+          <h3 class="project-title">Random Quote Generator</h3>
+          <p class="project-desc">
+            Get a fresh burst of study motivation and positive energy whenever you click for a new quote.
+          </p>
+          <div class="tools-used">
+            <span class="tool-tag">HTML</span>
+            <span class="tool-tag">CSS</span>
+            <span class="tool-tag">JavaScript</span>
+          </div>
+          <a href="projects/quote-generator/index.html" class="play-btn">
+            Play / Try it &#10024;
+          </a>
+        </article>
+
+        <!-- Project 5: Digital Clock with Greeting -->
+        <article class="project-card reveal">
+          <div class="card-icon" aria-hidden="true">&#9200;</div>
+          <h3 class="project-title">Digital Clock &amp; Greeting</h3>
+          <p class="project-desc">
+            Displays the live time, today's date, and a cheerful morning, afternoon, or evening greeting.
+          </p>
+          <div class="tools-used">
+            <span class="tool-tag">HTML</span>
+            <span class="tool-tag">CSS</span>
+            <span class="tool-tag">JavaScript</span>
+          </div>
+          <a href="projects/digital-clock/index.html" class="play-btn">
+            Play / Try it &#10024;
+          </a>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <p>
+      Made with &#128150; by <strong>Sophya Ademnur Berhe</strong> &bull; Grade 10, Merciful Paradise Academy, Ethiopia
+    </p>
+    <p class="footer-email">
+      <a href="mailto:sophyaademnur@gmail.com">sophyaademnur@gmail.com</a>
+    </p>
+  </footer>
+
+  <!-- Link to our external JavaScript file -->
+  <script src="script.js"></script>
+</body>
+</html>

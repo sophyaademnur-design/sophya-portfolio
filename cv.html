@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sophya Ademnur Berhe | Student CV</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --pink: #f7d8e6;
+      --lavender: #ece5fa;
+      --accent: #8d1d58;
+      --ink: #342b3b;
+      --muted: #625a69;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 28px 16px;
+      background: linear-gradient(135deg, #fff5fa, #f5f0ff, #f0f9ff);
+      color: var(--ink);
+      font: 10pt/1.45 "Quicksand", Arial, sans-serif;
+    }
+
+    .cv {
+      width: 210mm;
+      min-height: 297mm;
+      max-width: 100%;
+      margin: 0 auto;
+      padding: 17mm 19mm;
+      border: 1px solid var(--pink);
+      border-radius: 18px;
+      background: #fff;
+      box-shadow: 0 12px 34px rgba(75, 43, 82, 0.13);
+    }
+
+    header {
+      padding: 0 0 14px;
+      border-bottom: 3px solid var(--pink);
+      text-align: center;
+    }
+
+    h1 { margin: 0; color: var(--accent); font-size: 25pt; line-height: 1.2; }
+    .subtitle { margin: 7px 0 0; color: var(--muted); font-weight: 700; }
+    .contact { margin: 8px 0 0; }
+    a { color: var(--accent); text-underline-offset: 2px; }
+
+    section { margin-top: 15px; }
+    h2 {
+      margin: 0 0 6px;
+      padding: 5px 10px;
+      border-radius: 8px;
+      background: var(--lavender);
+      color: var(--accent);
+      font-size: 12pt;
+    }
+
+    p { margin: 5px 0; }
+    .skills { color: var(--ink); }
+    ul { margin: 5px 0 0; padding-left: 19px; }
+    li { margin: 4px 0; }
+
+    .portfolio-link {
+      display: block;
+      margin-top: 8px;
+      padding: 11px 12px;
+      border: 2px solid var(--accent);
+      border-radius: 10px;
+      background: #fff5fa;
+      text-align: center;
+      font-weight: 700;
+      overflow-wrap: anywhere;
+    }
+
+    .print-note { margin: 14px auto; text-align: center; color: var(--muted); font-size: 9pt; }
+    .print-button {
+      display: block;
+      margin: 0 auto;
+      padding: 10px 18px;
+      border: 0;
+      border-radius: 999px;
+      background: var(--accent);
+      color: #fff;
+      font: inherit;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    @media print {
+      @page { size: A4; margin: 0; }
+      body { padding: 0; background: #fff; font-size: 9.5pt; }
+      .cv { width: 210mm; height: 297mm; min-height: 0; padding: 15mm 18mm; border: 0; border-radius: 0; box-shadow: none; }
+      .print-note, .print-button { display: none; }
+      a { color: var(--accent); }
+    }
+  </style>
+</head>
+<body>
+  <main class="cv">
+    <header>
+      <h1>Sophya Ademnur Berhe</h1>
+      <p class="subtitle">Grade 10 Student &bull; Merciful Paradise Academy &bull; Ethiopia</p>
+      <p class="contact"><a href="mailto:sophyaademnur@gmail.com">sophyaademnur@gmail.com</a></p>
+    </header>
+
+    <section>
+      <h2>Profile</h2>
+      <p>I am a curious Grade 10 student who enjoys learning how websites work and creating friendly, colorful pages. I am building my skills in HTML, CSS, and JavaScript by making small projects and solving problems step by step.</p>
+    </section>
+
+    <section>
+      <h2>Skills &amp; Interests</h2>
+      <p class="skills"><strong>Skills:</strong> HTML, CSS, beginner JavaScript, responsive design, problem solving</p>
+      <p class="skills"><strong>Interests:</strong> creative web design, reading, learning, and exploring technology</p>
+    </section>
+
+    <section>
+      <h2>Selected Projects</h2>
+      <ul>
+        <li><strong>Rock Paper Scissors:</strong> An emoji game with computer moves, results, and score tracking.</li>
+        <li><strong>Schedule &amp; To-Do Manager:</strong> Add timed tasks, mark them complete, and track tasks left.</li>
+        <li><strong>Simple Calculator:</strong> A pastel calculator for the four basic math operations.</li>
+        <li><strong>Random Quote Generator:</strong> Find a positive or study-motivation quote with one click.</li>
+        <li><strong>Digital Clock &amp; Greeting:</strong> See the current time, date, and a greeting for the time of day.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Portfolio</h2>
+      <p>Click the link below to visit my projects and portfolio website.</p>
+      <a class="portfolio-link" href="https://sophyaademnur-design.github.io/sophya-portfolio/" target="_blank" rel="noopener noreferrer">
+        PORTFOLIO LINK &mdash; sophyaademnur-design.github.io/sophya-portfolio/
+      </a>
+    </section>
+  </main>
+
+  <p class="print-note">To save as a one-page PDF: choose Print, then select “Save as PDF.”</p>
+  <button class="print-button" type="button" onclick="window.print()">Print / Save as PDF</button>
+</body>
+</html>

@@ -1,0 +1,170 @@
+/* ==========================================================================
+   PROJECT 3: SIMPLE CALCULATOR - PASTEL GIRLY THEME
+   ========================================================================== */
+
+:root {
+  --pink: #ffd6e8;
+  --pink-light: #fff0f6;
+  --lavender: #e8ddff;
+  --peach: #ffe3d3;
+  --baby-blue: #d9f1ff;
+  --accent: #c92a76;
+  --accent-hover: #a61e61;
+  --text-dark: #3b2c44;
+  --text-muted: #635170;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  color: var(--text-dark);
+  background: linear-gradient(135deg, var(--pink-light), #f5efff, #eef9ff);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px 16px;
+}
+
+.page-wrapper {
+  width: 100%;
+  max-width: 360px;
+}
+
+.back-btn {
+  display: inline-block;
+  margin-bottom: 16px;
+  padding: 8px 18px;
+  background: #ffffff;
+  color: var(--accent);
+  border: 2px solid var(--pink);
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.back-btn:hover {
+  background-color: var(--pink);
+  transform: translateX(-3px);
+}
+
+.app-card {
+  background: #ffffff;
+  border: 2px solid var(--pink);
+  border-radius: 26px;
+  padding: 26px 22px;
+  box-shadow: 0 12px 30px rgba(133, 86, 138, 0.14);
+}
+
+h1 {
+  font-family: "Pacifico", cursive;
+  color: var(--accent);
+  font-size: 1.85rem;
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+/* Display Screen */
+.display-box {
+  background: linear-gradient(135deg, #fff5fa, #f3eeff);
+  border: 2px solid var(--lavender);
+  border-radius: 18px;
+  padding: 14px 16px;
+  text-align: right;
+  margin-bottom: 18px;
+  min-height: 82px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  overflow: hidden;
+}
+
+.expression-text {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  min-height: 20px;
+}
+
+.display-screen {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  word-break: break-all;
+}
+
+/* Keypad Grid */
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.btn {
+  border: none;
+  border-radius: 16px;
+  padding: 15px 10px;
+  font-family: inherit;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--text-dark);
+  cursor: pointer;
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  filter: brightness(0.96);
+}
+
+.btn:active {
+  transform: scale(0.96);
+}
+
+.btn-num {
+  background-color: var(--pink-light);
+  border: 1.5px solid var(--pink);
+}
+
+.btn-op {
+  background-color: var(--lavender);
+}
+
+.btn-clear {
+  background-color: var(--peach);
+  color: var(--accent);
+}
+
+.btn-util {
+  background-color: var(--baby-blue);
+}
+
+.btn-equals {
+  background-color: var(--accent);
+  color: #ffffff;
+  grid-row: span 2;
+}
+
+.btn-zero {
+  grid-column: span 2;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--text-dark);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+  }
+}

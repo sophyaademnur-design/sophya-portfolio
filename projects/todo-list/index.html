@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Schedule &amp; To-Do Manager | Sophya's Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="page-wrapper">
+    <!-- Back to Portfolio Button -->
+    <a href="../../index.html" class="back-btn">&#8592; Back to Portfolio</a>
+
+    <section class="app-card">
+      <h1>Schedule &amp; To-Do &#128221;</h1>
+      <p class="subtitle">Plan your day and check off tasks as you finish them!</p>
+
+      <!-- Form to Add a New Task -->
+      <form id="task-form" class="task-form">
+        <div class="input-group">
+          <label for="task-input" class="sr-only">Task description</label>
+          <input
+            type="text"
+            id="task-input"
+            placeholder="Add a task (e.g. Study Biology)..."
+            required
+          >
+        </div>
+
+        <div class="form-row">
+          <div class="time-group">
+            <label for="time-input" class="time-label">Optional time:</label>
+            <input type="time" id="time-input">
+          </div>
+          <button type="submit" class="add-btn">+ Add Task</button>
+        </div>
+      </form>
+
+      <!-- Counter for Remaining Tasks -->
+      <div class="status-bar" aria-live="polite">
+        <span id="tasks-left">0 tasks left</span>
+      </div>
+
+      <!-- Task List -->
+      <ul id="task-list" class="task-list"></ul>
+
+      <!-- Empty State Message -->
+      <p id="empty-message" class="empty-message">
+        No tasks yet! Add one above to get started &#10024;
+      </p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

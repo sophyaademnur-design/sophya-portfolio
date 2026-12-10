@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rock Paper Scissors | Sophya's Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="page-wrapper">
+    <!-- Back to Portfolio Button -->
+    <a href="../../index.html" class="back-btn">&#8592; Back to Portfolio</a>
+
+    <section class="app-card">
+      <h1>Rock Paper Scissors &#10024;</h1>
+      <p class="subtitle">Pick your move and see if you can beat the computer!</p>
+
+      <!-- Scoreboard -->
+      <div class="scoreboard" aria-label="Game scoreboard">
+        <div class="score-box player-box">
+          <span class="score-label">You</span>
+          <span class="score-value" id="player-score">0</span>
+        </div>
+        <div class="score-box draw-box">
+          <span class="score-label">Draws</span>
+          <span class="score-value" id="draw-score">0</span>
+        </div>
+        <div class="score-box computer-box">
+          <span class="score-label">Computer</span>
+          <span class="score-value" id="computer-score">0</span>
+        </div>
+      </div>
+
+      <!-- Choice Buttons -->
+      <div class="choices" role="group" aria-label="Choose rock, paper, or scissors">
+        <button type="button" class="choice-btn" data-choice="rock" aria-label="Choose Rock">
+          <span class="emoji" aria-hidden="true">&#9994;</span>
+          <span class="label">Rock</span>
+        </button>
+
+        <button type="button" class="choice-btn" data-choice="paper" aria-label="Choose Paper">
+          <span class="emoji" aria-hidden="true">&#9995;</span>
+          <span class="label">Paper</span>
+        </button>
+
+        <button type="button" class="choice-btn" data-choice="scissors" aria-label="Choose Scissors">
+          <span class="emoji" aria-hidden="true">&#9996;&#65039;</span>
+          <span class="label">Scissors</span>
+        </button>
+      </div>
+
+      <!-- Result Box -->
+      <div class="result-area" aria-live="polite">
+        <p id="moves-display" class="moves-text">Make your move to start!</p>
+        <p id="result-message" class="result-text"></p>
+      </div>
+
+      <!-- Reset Button -->
+      <button type="button" id="reset-btn" class="reset-btn">Reset Score</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
